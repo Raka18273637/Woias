@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "ragdollphysics",
+    "name": "Ragdoll Physics",
+    "description": "Mob dan pemain yang mati jadi ragdoll fisika (client-side, 1.12.2).",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": []
+  }
+]
